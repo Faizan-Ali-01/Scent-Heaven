@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Example</title>
+    <style>
+        .ball {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            position: fixed;
+            bottom: 40px;
+            left: 40px;
+            cursor: pointer;
+        }
+
+        .box {
+            height: 5rem;
+            width: 5rem;
+            background-color: red;
+            position: absolute;
+            right: 40px;
+            top: 40px;
+        }
+
+        .animate {
+            position: absolute;
+            transition: transform 1s ease, opacity 1s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="ball"></div>
+
+    <script>
+        document.querySelector(".ball").addEventListener("click", (e) => {
+            const clickedElement = e.target;
+
+            // Clone the clicked element
+            const clonedElement = clickedElement.cloneNode(true);
+            document.body.appendChild(clonedElement);
+
+            // Position the cloned element at the same position as the original
+            const ballRect = clickedElement.getBoundingClientRect();
+            clonedElement.style.left = `${ballRect.left}px`;
+            clonedElement.style.top = `${ballRect.top}px`;
+            clonedElement.style.width = `${ballRect.width}px`;
+            clonedElement.style.height = `${ballRect.height}px`;
+            clonedElement.style.position = "absolute";
+
+            // Get the target (box) element position
+            const boxElement = document.querySelector(".box");
+            const boxRect = boxElement.getBoundingClientRect();
+
+            // Calculate the translation values
+            const deltaX = boxRect.left - ballRect.left + boxRect.width / 2 - ballRect.width / 2;
+            const deltaY = boxRect.top - ballRect.top + boxRect.height / 2 - ballRect.height / 2;
+
+            // Apply the animation
+            requestAnimationFrame(() => {
+                clonedElement.style.transform = `translate(${deltaX}px, ${deltaY}px) scale(0.3)`;
+                clonedElement.style.transition = "transform 1s ease, opacity 1s ease";
+                clonedElement.style.opacity = "0";
+            });
+
+            // Remove the cloned element after the animation ends
+            clonedElement.addEventListener("transitionend", () => {
+                clonedElement.remove();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+[
+    {
+        "name": "Fresh Bloom",
+        "description": "A light floral scent perfect for daily freshness.",
+        "detail": "A delicate blend of jasmine, rose, and lily of the valley. Ideal for casual wear during the day, this fragrance gives off a fresh, floral vibe that’s not overpowering. Suitable for both work and weekend outings.",
+        "price": "Rs. 2500",
+        "image1": "images/product-images/fresh-bloom-1.jpeg",
+        "image2": "images/product-images/fresh-bloom-2.jpeg",
+        "category": "Everyday Wear"
+    },
+    {
+        "name": "Citrus Mist",
+        "description": "A zesty citrus fragrance for a refreshing start.",
+        "detail": "With notes of orange, lemon, and a hint of mint, Citrus Mist is a lively fragrance perfect for energizing your day. Its bright and fresh composition makes it perfect for daily Wear, especially during warm weather or active days.",
+        "price": "Rs. 2200",
+        "image1": "images/product-images/citrus-mist-1.jpeg",
+        "image2": "images/product-images/citrus-mist-2.jpeg",
+        "category": "Everyday Wear"
+    },
+    {
+        "name": "Morning Dew",
+        "description": "A soft, clean aroma that feels like morning air.",
+        "detail": "Combining the subtle notes of green tea, cucumber, and fresh lily, Morning Dew offers a calming and clean scent. Ideal for everyday wear, it suits casual settings or a fresh touch before work or a workout.",
+        "price": "Rs. 2000",
+        "image1": "images/product-images/morning-dew-1.jpeg",
+        "image2": "images/product-images/morning-dew-2.jpeg",
+        "category": "Everyday Wear"
+    },
+    {
+        "name": "Ocean Breeze",
+        "description": "A crisp, aquatic scent to keep you fresh all day.",
+        "detail": "Featuring notes of sea breeze, cucumber, and subtle florals, Ocean Breeze captures the essence of the open water. It's perfect for an active day, especially in the warmer months, offering a refreshing and cool sensation.",
+        "price": "Rs. 2800",
+        "image1": "images/product-images/ocean-breeze-1.jpeg",
+        "image2": "images/product-images/ocean-breeze-2.jpeg",
+        "category": "Everyday Wear"
+    },
+    {
+        "name": "Midnight Romance",
+        "description": "A deep, seductive scent for unforgettable nights.",
+        "detail": "A blend of vanilla, rose, and musk creates a warm and inviting fragrance perfect for intimate gatherings or romantic evenings. Midnight Romance is designed for those looking to leave a lasting impression.",
+        "price": "Rs. 6000",
+        "image1": "images/product-images/midnight-romance-1.jpeg",
+        "image2": "images/product-images/midnight-romance-2.jpeg",
+        "category": "Special Occasions"
+    },
+    {
+        "name": "Eternal Elegance",
+        "description": "A timeless fragrance for prestigious events.",
+        "detail": "Eternal Elegance features an exquisite blend of rose, sandalwood, and amber. This fragrance is the perfect choice for formal events, red carpet occasions, or any moment where elegance and grace are required.",
+        "price": "Rs. 7000",
+        "image1": "images/product-images/eternal-elegance-1.jpeg",
+        "image2": "images/product-images/eternal-elegance-2.jpeg",
+        "category": "Special Occasions"
+    },
+    {
+        "name": "Royal Blossom",
+        "description": "A regal and floral fragrance for elite gatherings.",
+        "detail": "Blending rich floral notes like lily and violet with a base of vanilla and sandalwood, Royal Blossom exudes a royal aura. Perfect for gala dinners, weddings, or any event that demands grace and poise.",
+        "price": "Rs. 7500",
+        "image1": "images/product-images/royal-blossom-1.jpeg",
+        "image2": "images/product-images/royal-blossom-2.jpeg",
+        "category": "Special Occasions"
+    },
+    {
+        "name": "Opulent Grace",
+        "description": "A refined and luxurious scent for grand celebrations.",
+        "detail": "A blend of oud, amber, and rose, Opulent Grace offers a sophisticated, long-lasting scent. This fragrance is ideal for formal affairs or luxurious occasions, where you want to make a statement with elegance.",
+        "price": "Rs. 8000",
+        "image1": "images/product-images/opulent-grace-1.jpeg",
+        "image2": "images/product-images/opulent-grace-2.jpeg",
+        "category": "Special Occasions"
+    },
+    {
+        "name": "Mystic Amber",
+        "description": "An exotic and sensual fragrance for glamorous events.",
+        "detail": "Mystic Amber combines amber, patchouli, and vanilla for a deep, sensual aroma that captivates the senses. Ideal for evening galas, anniversaries, and special celebrations, this fragrance leaves a bold yet refined impression.",
+        "price": "Rs. 6500",
+        "image1": "images/product-images/mystic-amber-1.jpeg",
+        "image2": "images/product-images/mystic-amber-2.jpeg",
+        "category": "Special Occasions"
+    },
+    {
+        "name": "Urban Edge",
+        "description": "A bold, woody scent for the modern man.",
+        "detail": "With top notes of citrus and black pepper, blended with a heart of cedarwood and patchouli, Urban Edge exudes confidence and strength. Perfect for a day in the office or an evening out, this fragrance is ideal for men who want to leave a lasting impression.",
+        "price": "Rs. 3500",
+        "image1": "images/product-images/urban-edge-1.jpeg",
+        "image2": "images/product-images/urban-edge-2.jpeg",
+        "category": "For Men"
+    },
+    {
+        "name": "Leather Noir",
+        "description": "A rich, leather-inspired scent with depth.",
+        "detail": "Blending rich leather with smoky vetiver and a hint of vanilla, Leather Noir creates a strong, masculine fragrance. Ideal for evening wear or special occasions, it's perfect for men who appreciate bold and refined scents.",
+        "price": "Rs. 4000",
+        "image1": "images/product-images/leather-noir-1.jpeg",
+        "image2": "images/product-images/leather-noir-2.jpeg",
+        "category": "For Men"
+    },
+    {
+        "name": "Sporty Rush",
+        "description": "A fresh, energizing fragrance for an active lifestyle.",
+        "detail": "Sporty Rush features citrusy notes of lemon and lime with a fresh aquatic base, making it ideal for active days. Perfect for the gym, outdoor activities, or just casual daily wear, this fragrance keeps you feeling fresh and vibrant all day long.",
+        "price": "Rs. 3000",
+        "image1": "images/product-images/sporty-rush-1.jpeg",
+        "image2": "images/product-images/sporty-rush-2.jpeg",
+        "category": "For Men"
+    },
+    {
+        "name": "Mystic Wood",
+        "description": "A deep, earthy fragrance with a touch of mystery.",
+        "detail": "Mystic Wood combines rich sandalwood, smoky vetiver, and hints of spicy amber to create a fragrance that’s both powerful and enigmatic. Perfect for evening events or special occasions, this fragrance is for men who love complex and captivating scents.",
+        "price": "Rs. 4500",
+        "image1": "images/product-images/mystic-wood-1.jpeg",
+        "image2": "images/product-images/mystic-wood-2.jpeg",
+        "category": "For Men"
+    },
+    {
+        "name": "Citrus Power",
+        "description": "A refreshing, citrus-driven scent to boost your day.",
+        "detail": "Citrus Power blends notes of fresh orange, grapefruit, and lemon, providing a refreshing and invigorating experience. It’s perfect for daily wear, whether at work or play, and is ideal for men who enjoy light, fresh fragrances.",
+        "price": "Rs. 3200",
+        "image1": "images/product-images/citrus-power-1.jpeg",
+        "image2": "images/product-images/citrus-power-2.jpeg",
+        "category": "For Men"
+    },
+    {
+        "name": "Floral Essence",
+        "description": "A delicate, feminine fragrance with floral notes.",
+        "detail": "Floral Essence blends the sweetness of rose and jasmine with a hint of vanilla and sandalwood, creating a soft yet captivating fragrance. Perfect for day-to-day wear, it's ideal for women who appreciate light and elegant scents.",
+        "price": "Rs. 3500",
+        "image1": "images/product-images/floral-essence-1.jpeg",
+        "image2": "images/product-images/floral-essence-2.jpeg",
+        "category": "For Women"
+    },
+    {
+        "name": "Mystic Bloom",
+        "description": "A seductive fragrance with notes of exotic florals.",
+        "detail": "Mystic Bloom features a beautiful combination of tuberose, orange blossom, and a soft base of amber. This fragrance is perfect for romantic evenings or formal occasions, making it ideal for women who want to captivate the room.",
+        "price": "Rs. 4000",
+        "image1": "images/product-images/mystic-bloom-1.jpeg",
+        "image2": "images/product-images/mystic-bloom-2.jpeg",
+        "category": "For Women"
+    },
+    {
+        "name": "Vanilla Dream",
+        "description": "A sweet, warm fragrance with a touch of vanilla.",
+        "detail": "Vanilla Dream combines the rich sweetness of vanilla with light floral notes, creating a comforting and inviting fragrance. Ideal for casual daily wear, this scent is perfect for women who enjoy warm, sweet fragrances.",
+        "price": "Rs. 3200",
+        "image1": "images/product-images/vanilla-dream-1.jpeg",
+        "image2": "images/product-images/vanilla-dream-2.jpeg",
+        "category": "For Women"
+    },
+    {
+        "name": "Eternal Rose",
+        "description": "A timeless floral fragrance with a touch of elegance.",
+        "detail": "Eternal Rose brings together the classic scent of rose with notes of lily, musk, and vanilla. It's a fragrance that’s perfect for any formal occasion or evening event, designed for women who enjoy elegant and sophisticated scents.",
+        "price": "Rs. 4500",
+        "image1": "images/product-images/eternal-rose-1.jpeg",
+        "image2": "images/product-images/eternal-rose-2.jpeg",
+        "category": "For Women"
+    },
+    {
+        "name": "Peach Blossom",
+        "description": "A fruity floral fragrance for the carefree woman.",
+        "detail": "Peach Blossom combines juicy peach with floral notes of peony and a hint of amber. It’s a playful, vibrant fragrance perfect for spring or summer, ideal for women who love fresh, fruity, and floral scents.",
+        "price": "Rs. 3300",
+        "image1": "images/product-images/peach-blossom-1.jpeg",
+        "image2": "images/product-images/peach-blossom-2.jpeg",
+        "category": "For Women"
+    },
+    {
+        "name": "Citrus Breeze",
+        "description": "A fresh, energizing fragrance perfect for the office.",
+        "detail": "Citrus Breeze blends crisp lemon and lime with subtle notes of mint and green tea, offering a refreshing, clean scent. Ideal for office wear, this fragrance keeps you feeling energized and professional throughout your workday.",
+        "price": "Rs. 3200",
+        "image1": "images/product-images/citrus-breeze-1.jpeg",
+        "image2": "images/product-images/citrus-breeze-2.jpeg",
+        "category": "Office / Work"
+    },
+    {
+        "name": "Fresh Linen",
+        "description": "A light, crisp scent that reminds you of freshly laundered linens.",
+        "detail": "Fresh Linen features light floral and powdery notes with a base of soft musk, creating a clean and subtle fragrance. Perfect for the office or any work environment, it offers a refreshing experience without being overpowering.",
+        "price": "Rs. 3100",
+        "image1": "images/product-images/fresh-linen-1.jpeg",
+        "image2": "images/product-images/fresh-linen-2.jpeg",
+        "category": "Office / Work"
+    },
+    {
+        "name": "Sleek Amber",
+        "description": "A sophisticated fragrance for the modern professional.",
+        "detail": "Sleek Amber combines the richness of amber with subtle hints of vanilla, sandalwood, and a touch of floral notes. Perfect for a professional setting, this fragrance adds a layer of refinement and elegance to your office attire.",
+        "price": "Rs. 3800",
+        "image1": "images/product-images/sleek-amber-1.jpeg",
+        "image2": "images/product-images/sleek-amber-2.jpeg",
+        "category": "Office / Work"
+    },
+    {
+        "name": "Green Tea Mist",
+        "description": "A refreshing, clean fragrance with a green tea twist.",
+        "detail": "Green Tea Mist combines invigorating green tea with a touch of jasmine and citrus, offering a clean and refreshing fragrance. Ideal for everyday office wear, it is subtle, energizing, and never overpowering.",
+        "price": "Rs. 3000",
+        "image1": "images/product-images/green-tea-mist-1.jpeg",
+        "image2": "images/product-images/green-tea-mist-2.jpeg",
+        "category": "Office / Work"
+    },
+    {
+        "name": "Lily Breeze",
+        "description": "A soft, floral fragrance perfect for a professional atmosphere.",
+        "detail": "Lily Breeze features delicate lily notes blended with hints of fresh greenery and a soft musk base. It’s perfect for the workplace, offering a calm, composed fragrance that keeps you feeling fresh and focWeard throughout the day.",
+        "price": "Rs. 3500",
+        "image1": "images/product-images/lily-breeze-1.jpeg",
+        "image2": "images/product-images/lily-breeze-2.jpeg",
+        "category": "Office / Work"
+    },
+    {
+        "name": "Royal Oud",
+        "description": "An exquisite, bold fragrance with rich oud notes.",
+        "detail": "Royal Oud is a luxurious blend of rare oud, saffron, and amber, complemented by subtle floral notes. Its deep, complex scent makes it perfect for sophisticated evenings and grand occasions, a fragrance designed for those who appreciate opulence.",
+        "price": "Rs. 8500",
+        "image1": "images/product-images/royal-oud-1.jpeg",
+        "image2": "images/product-images/royal-oud-2.jpeg",
+        "category": "Premium"
+    },
+    {
+        "name": "Imperial Rose",
+        "description": "A refined fragrance with the elegance of rare roses.",
+        "detail": "Imperial Rose combines the timeless scent of Bulgarian rose with a hint of patchouli and vanilla, offering a luxurious and romantic aroma. Perfect for those special moments when you want to feel truly extraordinary, this fragrance is a symbol of grace and elegance.",
+        "price": "Rs. 9500",
+        "image1": "images/product-images/imperial-rose-1.jpeg",
+        "image2": "images/product-images/imperial-rose-2.jpeg",
+        "category": "Premium"
+    },
+    {
+        "name": "Golden Amber",
+        "description": "A rich and exotic fragrance with warm amber notes.",
+        "detail": "Golden Amber features a beautiful balance of amber, musk, and sandalwood, enriched with a touch of honey and vanilla. This opulent fragrance is perfect for evening wear and grand events, providing an aura of warmth and luxury.",
+        "price": "Rs. 9200",
+        "image1": "images/product-images/golden-amber-1.jpeg",
+        "image2": "images/product-images/golden-amber-2.jpeg",
+        "category": "Premium"
+    },
+    {
+        "name": "Velvet Mirage",
+        "description": "A deep, sensual fragrance with musky undertones.",
+        "detail": "Velvet Musk is a mesmerizing blend of white musk, vanilla, and a hint of jasmine, creating a rich and sensual fragrance. Ideal for evening events or intimate gatherings, this perfume offers a luxurious, soft yet intense scent that lingers in the air.",
+        "price": "Rs. 11000",
+        "image1": "images/product-images/velvet-mirrage-1.jpeg",
+        "image2": "images/product-images/velvet-mirrage-2.jpeg",
+        "category": "Premium"
+    },
+    {
+        "name": "Amber Essence",
+        "description": "A luxurious and warm fragrance with an amber-rich base.",
+        "detail": "Amber Essence is an indulgent blend of amber, vanilla, and patchouli, enriched with hints of rose and wood. This fragrance exudes warmth, making it ideal for both day and evening wear. Perfect for those who seek a refined and unforgettable scent.",
+        "price": "Rs. 10500",
+        "image1": "images/product-images/amber-essence-1.jpeg",
+        "image2": "images/product-images/amber-essence-2.jpeg",
+        "category": "Premium"
+    }
+]

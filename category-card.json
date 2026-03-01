@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Everyday Wear",
+        "image": "images/everyday-wear.jpeg"
+    },
+    {
+        "title": "Special Occasions",
+        "image": "images/special-occasions.jpeg"
+    },
+    {
+        "title": "Office / Work",
+        "image": "images/office-work.jpeg"
+    },
+    {
+        "title": "For Men",
+        "image": "images/for-men.jpeg"
+    },
+    {
+        "title": "For Women",
+        "image": "images/for-women.jpeg"
+    },
+    {
+        "title": "Premium",
+        "image": "images/premium.jpeg"
+    }
+]
